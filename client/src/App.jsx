@@ -81,14 +81,17 @@ export default function App() {
   }
   function hostAction(event, extra = {}) { socket.emit(event, { code, hostToken, ...extra }); }
   function toggleMark(value) {
-    if (value === "FREE" || value == null) return;
+    // Players may only mark a number after the caller has announced it.
+    // Announcing a number never marks it automatically; the player must tap it.
+    if (value === "FREE" || value == null || !calledSet.has(value)) return;
     setManualMarks(prev => {
       const next = prev.includes(value) ? prev.filter(n => n !== value) : [...prev, value];
       localStorage.setItem(makeLocalMarkKey(code, playerId), JSON.stringify(next));
       return next;
     });
   }
-  function isMarked(value) { return value === "FREE" || calledSet.has(value) || manualMarks.includes(value); }
+  // Only the player's own manual selection is shown as marked.
+  function isMarked(value) { return value === "FREE" || manualMarks.includes(value); }
   function leaveRoom() {
     if (socket.connected) socket.disconnect();
     setScreen("home"); setRole(null); setCode(""); setPlayerId(""); setHostToken("");
@@ -165,7 +168,7 @@ export default function App() {
           <div className="panel">
             <div className="section-heading"><div><span className="eyebrow">YOUR {isHousie ? "TICKET" : "CARD"}</span><h3>{isHost ? `Host ${gameTitle} ${isHousie ? "ticket" : "card"}` : `Your ${gameTitle} ${isHousie ? "ticket" : "card"}`}</h3></div><span className="small-muted">Tap to mark</span></div>
             {isHousie ? <HousieCard card={card} isMarked={isMarked} onToggle={toggleMark}/> : <BingoCard card={card} isMarked={isMarked} onToggle={toggleMark}/>}
-            <div className="card-legend"><span><i className="legend-called"/> Called number</span><span><i className="legend-manual"/> Your mark</span>{!isHousie && <span><i className="legend-free"/> Free space</span>}</div>
+            <div className="card-legend"><span><i className="legend-called"/> Called numbers can be marked</span><span><i className="legend-manual"/> Your mark</span>{!isHousie && <span><i className="legend-free"/> Free space</span>}</div>
             {isHousie ? <div className="housie-claims">
               <h4>Claim your prize</h4>
               <div className="claim-grid">{housiePrizes.map(([key, label]) => <button key={key} className="outline claim-button" disabled={!!room.claims?.[key] || room.status === "waiting"} onClick={() => socket.emit("player:claim-housie", { code, claimType: key })}>{room.claims?.[key] ? `${label}: ${room.claims[key].name}` : label}</button>)}</div>
