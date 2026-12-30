@@ -269,7 +269,9 @@ io.on("connection", socket => {
     };
     game.strokes.push(safeStroke);
     game.redoStack = [];
-    io.to(room.code).emit("room:update", publicRoom(room));
+    // Broadcast only the new segment. A full room:update on every pointer
+    // movement forced every player to re-render and redraw the entire canvas.
+    io.to(room.code).emit("doodle:stroke", { stroke: safeStroke, drawerId: socket.id });
   });
 
   socket.on("doodle:undo", ({ code, roundId }) => {

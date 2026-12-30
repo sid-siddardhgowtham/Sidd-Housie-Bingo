@@ -24,6 +24,8 @@ function DrawingCanvas({ canDraw, socket, code, roundId, strokes = [] }) {
   const [brushSize, setBrushSize] = useState(4);
   const [eraserSize, setEraserSize] = useState(22);
 
+  // Full redraw only when the authoritative stroke list changes (round start,
+  // undo, redo or clear). Individual pointer moves are drawn immediately below.
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
@@ -33,6 +35,17 @@ function DrawingCanvas({ canDraw, socket, code, roundId, strokes = [] }) {
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     strokes.forEach(stroke => drawStroke(ctx, stroke));
   }, [strokes]);
+
+  useEffect(() => {
+    const onRemoteStroke = ({ stroke, drawerId }) => {
+      // The drawer already painted this segment locally; don't paint it twice.
+      if (!stroke || drawerId === socket.id) return;
+      const ctx = canvasRef.current?.getContext("2d");
+      if (ctx) drawStroke(ctx, stroke);
+    };
+    socket.on("doodle:stroke", onRemoteStroke);
+    return () => socket.off("doodle:stroke", onRemoteStroke);
+  }, [socket]);
 
   function pointFromEvent(event) {
     const rect = canvasRef.current.getBoundingClientRect();
@@ -55,6 +68,9 @@ function DrawingCanvas({ canDraw, socket, code, roundId, strokes = [] }) {
       id: strokeId.current, from: lastPoint.current, to: next,
       color, tool, width: tool === "eraser" ? eraserSize : brushSize
     };
+    // Paint locally first for zero perceived network delay.
+    const ctx = canvasRef.current?.getContext("2d");
+    if (ctx) drawStroke(ctx, stroke);
     socket.emit("doodle:stroke", { code, roundId, stroke });
     lastPoint.current = next;
   }
@@ -63,7 +79,7 @@ function DrawingCanvas({ canDraw, socket, code, roundId, strokes = [] }) {
 
   return <div className="drawing-wrap">
     <canvas ref={canvasRef} width="1000" height="620" className={canDraw ? "drawing-canvas can-draw" : "drawing-canvas"}
-      onPointerDown={begin} onPointerMove={move} onPointerUp={end} onPointerCancel={end} onPointerLeave={end}/>
+      onPointerDown={begin} onPointerMove={move} onPointerUp={end} onPointerCancel={end}/>
     {canDraw && <div className="drawing-tools drawing-tools-expanded">
       <div className="drawing-tool-actions">
         <button type="button" className={tool === "brush" ? "tool-active" : "outline"} onClick={() => setTool("brush")}>Brush</button>
