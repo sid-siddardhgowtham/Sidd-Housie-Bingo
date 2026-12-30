@@ -1,0 +1,1202 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{
+  --bg-main:#071522;
+  --bg-card:#10283A;
+  --bg-card-hover:#173B50;
+  --bg-input:#0A1D2B;
+  --primary:#36A9E8;
+  --primary-light:#62C8F2;
+  --primary-hover:#1687C4;
+  --text-main:#F2FBFF;
+  --text-muted:#A9C5D2;
+  --border:#24516A;
+  --success:#35D69A;
+  --danger:#FF647C;
+  font-family:'DM Sans',sans-serif;
+  color:var(--text-main);
+  background:var(--bg-main);
+}
+:root{font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}body{margin:0;min-width:320px;background:radial-gradient(ellipse at 15% 0%,#172B4A 0,transparent 42%),var(--bg-main);color:var(--text-main);min-height:100vh}
+button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}
+.page{max-width:1120px;margin:0 auto;padding:38px 24px 28px}.brand{display:flex;align-items:center;gap:13px}.brand-icon{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#3B82F6,#1D4ED8);display:grid;place-items:center;color:#202332;font:700 27px 'Space Grotesk';box-shadow:0 8px 24px #2563EB30}.brand h1{font:700 20px 'Space Grotesk';margin:0}.brand p{margin:3px 0 0;color:#8493aa;font-size:12px}.brand.small .brand-icon{width:39px;height:39px;font-size:22px}.brand.small h1{font-size:17px}
+.hero{text-align:center;padding:76px 0 45px}.eyebrow{font-size:10px;letter-spacing:2px;font-weight:800;color:#60A5FA}.hero h2{font:700 clamp(36px,6vw,58px)/1.08 'Space Grotesk';margin:17px 0}.hero h2 em{font-style:normal;color:#60A5FA}.muted{color:#91a0b5}.hero p{font-size:15px}.entry-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:790px;margin:auto}.panel{background:var(--bg-card);border:1px solid var(--border);border-radius:18px;padding:23px;box-shadow:0 12px 35px #0002}.panel h3{font:600 20px 'Space Grotesk';margin:7px 0}.panel-icon{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:25px;margin-bottom:14px}.host-icon{background:#60A5FA20;color:#60A5FA}.player-icon{background:#62a6ff20;color:#62a6ff}.panel>p{font-size:13px;line-height:1.5;min-height:40px}.panel label{display:block;color:#aab6c7;font-size:12px;font-weight:700;margin:17px 0 7px}.panel input,.interval-control select{width:100%;background:var(--bg-input);border:1px solid var(--border);border-radius:9px;padding:12px 13px;color:#f3f6fa;outline:none}.panel input:focus,.interval-control select:focus{border-color:#60A5FA}.primary,.secondary,.outline,.ghost{border:0;border-radius:10px;padding:12px 16px;font-weight:800}.primary{background:#2563EB;color:#202332}.secondary{background:var(--primary-light);color:white}.full{width:100%;margin-top:19px}.full span{float:right}.footnote{text-align:center;color:#687991;font-size:12px;margin:26px}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}.top-actions{display:flex;align-items:center;gap:13px}.status{font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#aab7c9}.status.running{color:#5de0a2}.status.paused{color:#60A5FA}.ghost{background:#202d3e;color:#bdc9d8;padding:9px 13px}.host-banner{background:linear-gradient(115deg,#26344a,#182538);border:1px solid #43516a;border-radius:17px;padding:23px 26px;display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:22px}.host-banner h2{font:600 23px 'Space Grotesk';margin:7px 0}.host-banner p{margin:0;color:#9eacc0;font-size:13px}.passcode{min-width:190px;text-align:center;background:var(--bg-input);border:1px solid var(--border);border-radius:13px;padding:13px}.passcode span{display:block;font-size:9px;letter-spacing:1.6px;color:#9eacc0}.passcode strong{display:block;font:700 30px 'Space Grotesk';letter-spacing:4px;color:#60A5FA;margin:4px}.passcode button{border:0;background:none;color:#8db9ff;font-size:11px;font-weight:700}.game-layout{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:20px}.main-column,.side-column{display:flex;flex-direction:column;gap:18px}.section-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.section-heading h3{margin:5px 0 0}.live-dot{font-size:10px;color:#68dda5;font-weight:800;letter-spacing:1px}.current-panel{text-align:center}.current-panel .section-heading{text-align:left}.current-number{font:700 clamp(76px,13vw,118px)/1 'Space Grotesk';color:#60A5FA;text-shadow:0 8px 38px #2563EB30;margin:20px 0 8px}.center{text-align:center;font-size:12px}.host-controls{border-top:1px solid #2c3b50;margin-top:21px;padding-top:17px;display:flex;justify-content:space-between;align-items:end;gap:15px;text-align:left}.interval-control{width:170px}.interval-control label{margin:0 0 7px}.interval-control select{padding:10px}.control-buttons{display:flex;gap:8px}.control-buttons button{padding:11px 14px}.outline{background:transparent;border:1px solid #51627b;color:#c6d0dd}.player-message{border-top:1px solid #2c3b50;padding-top:15px;margin-top:18px;color:#9fb0c5;font-size:13px}.bingo-card{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;max-width:510px;margin:0 auto}.bingo-head{height:36px;display:grid;place-items:center;color:#60A5FA;font:700 18px 'Space Grotesk'}.bingo-cell{aspect-ratio:1;border:1px solid #35465d;background:#101a29;color:#edf2f8;border-radius:9px;font:700 clamp(13px,2vw,19px) 'Space Grotesk';transition:.15s}.bingo-cell:hover{border-color:#60A5FA}.bingo-cell.marked{background:#236c55;border-color:#4bd39a;color:#e9fff5;box-shadow:inset 0 0 0 1px #4bd39a}.bingo-cell.free{background:#172B4A;color:#60A5FA;border-color:#315B91}.card-legend{display:flex;justify-content:center;gap:17px;flex-wrap:wrap;color:#91a0b5;font-size:10px;margin:16px 0}.card-legend span{display:flex;align-items:center;gap:6px}.card-legend i{width:9px;height:9px;border-radius:3px;display:inline-block}.legend-called{background:#236c55}.legend-manual{background:#4a8fe8}.legend-free{background:#315B91}.bingo-button{width:100%;border:0;border-radius:10px;padding:13px;background:linear-gradient(90deg,#2563EB,#3B82F6);color:#202332;font-weight:900;letter-spacing:1px}.tiny{font-size:10px;line-height:1.5}.count-pill{background:#27364a;color:#dce5f1;padding:5px 9px;border-radius:20px;font-size:11px}.called-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(39px,1fr));gap:7px}.called-grid span{height:38px;display:grid;place-items:center;border-radius:8px;background:#202d3e;color:#dce6f3;font-weight:700;font-size:13px}.called-grid span.latest{background:#3B82F6;color:#1e2938}.empty-state{text-align:center;padding:25px 10px;color:#7f90a8;font-size:12px}.player-list{display:flex;flex-direction:column;gap:14px}.player-row{display:flex;align-items:center;gap:10px}.avatar{width:34px;height:34px;border-radius:11px;background:#2b4662;color:#b9d7fa;display:grid;place-items:center;font-weight:800}.player-row strong{display:block;font-size:12px}.player-row small{display:block;color:#8292a8;font-size:10px;margin-top:3px}.crown{margin-left:auto;color:#60A5FA}.sound-panel{display:flex;justify-content:space-between;align-items:center;gap:10px}.sound-panel strong{font-size:12px}.sound-panel p{margin:5px 0 0}.switch{position:relative;width:40px;height:23px;display:block}.switch input{opacity:0;width:0;height:0}.switch span{position:absolute;inset:0;border-radius:20px;background:#526176;cursor:pointer}.switch span:before{content:"";position:absolute;width:17px;height:17px;left:3px;top:3px;background:white;border-radius:50%;transition:.2s}.switch input:checked+span{background:#2eae7c}.switch input:checked+span:before{transform:translateX(17px)}.winner-panel{text-align:center;background:#2a382d;border:1px solid #52734e;border-radius:16px;padding:22px}.winner-cup{font-size:34px}.winner-panel h3{font:700 25px 'Space Grotesk';margin:8px}.winner-panel p{color:#9ac8a5;font-size:12px}.toast{background:#203e36;border:1px solid #39765f;color:#b9f3d8;padding:12px 14px;border-radius:10px;font-size:12px;margin-top:12px}.toast.error{background:#482b31;border-color:#81414d;color:#ffc6cd}.game-footer{text-align:center;color:#5d6e84;font-size:10px;padding:30px}.small-muted{color:#8292a8;font-size:10px}.bingo-card+.card-legend{margin-top:17px}
+@media(max-width:800px){.game-layout{grid-template-columns:1fr}.side-column{display:grid;grid-template-columns:1fr 1fr}.players-panel{grid-row:span 2}.host-banner{align-items:flex-start;flex-direction:column}.passcode{width:100%}}
+@media(max-width:560px){.page{padding:22px 14px}.hero{padding:55px 0 30px}.entry-grid{grid-template-columns:1fr}.panel{padding:18px}.game-layout{gap:13px}.host-controls{align-items:stretch;flex-direction:column}.interval-control{width:100%}.control-buttons{display:grid;grid-template-columns:1fr 1fr}.side-column{display:flex}.topbar{align-items:flex-start}.bingo-card{gap:4px}.bingo-cell{border-radius:6px}.card-legend{gap:9px}.current-number{font-size:85px}}
+
+/* Game type selection and Housie ticket */
+.game-picker{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:790px;margin:0 auto 22px}
+.game-choice{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:8px;padding:20px;background:var(--bg-card);border:1px solid var(--border);border-radius:16px;color:#eef3fb;cursor:pointer;transition:.15s}
+.game-choice.selected{border-color:#2563EB;box-shadow:0 0 0 2px #2563EB30;background:#202b39}
+.choice-icon{width:42px;height:42px;border-radius:12px;background:#2563EB20;color:#60A5FA;display:grid;place-items:center;font:700 20px 'Space Grotesk'}
+.game-choice strong{font:700 16px 'Space Grotesk'}
+.game-choice small{color:#91a0b5;font-size:11px;line-height:1.5}
+.housie-ticket{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;max-width:650px;margin:0 auto;background:#27364b;padding:7px;border-radius:12px}
+.housie-cell{min-width:0;aspect-ratio:1.12;border:1px solid #40536d;background:#101a29;color:#edf2f8;border-radius:6px;font:700 clamp(11px,1.8vw,17px) 'Space Grotesk';padding:0}
+.housie-cell.marked{background:#236c55;border-color:#4bd39a;color:#e9fff5;box-shadow:inset 0 0 0 1px #4bd39a}
+.housie-cell.blank{background:#0c1420;border-color:#1b293b;cursor:default}
+.housie-claims{margin-top:18px;border-top:1px solid #2c3b50;padding-top:15px}
+.housie-claims h4{margin:0 0 12px;font:600 15px 'Space Grotesk'}
+.claim-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.claim-button{font-size:11px;padding:10px 8px}
+.prize-list{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.prize-list>div{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#aebbd0}
+.prize-list strong{color:#60A5FA;text-align:right}
+@media(max-width:560px){.game-picker{grid-template-columns:1fr}.housie-ticket{gap:3px;padding:5px}.housie-cell{border-radius:4px;font-size:12px}.claim-grid{grid-template-columns:1fr 1fr}}
+
+/* Simplified Sidd home screen */
+.brand-avatar{width:54px;height:54px;flex:0 0 54px;object-fit:cover;border-radius:50%;border:2px solid #dce6f2;background:#fff;box-shadow:0 8px 24px #0003}.home-brand{justify-content:center;margin:0 auto 28px}.home-brand h1{font-size:25px}.game-picker{margin-top:8px}
+
+/* Siddardh Gowtham platform branding + expandable game cards */
+.home-page{max-width:1100px}.home-brand{gap:14px;margin-bottom:8px}.home-brand .brand-icon{width:54px;height:54px;border-radius:17px;background:linear-gradient(135deg,#1678e8,#7c3aed);font-size:17px;letter-spacing:-1px}.home-brand h1{font-size:clamp(24px,4vw,34px);margin:0}.home-brand p{color:#9eacc0;margin:5px 0 0;font-size:12px}.home-intro{text-align:center;padding:40px 0 25px}.home-intro h2{font:700 clamp(30px,5vw,46px)/1.1 'Space Grotesk';margin:12px 0}.home-intro h2 em{font-style:normal;color:#60A5FA}.home-intro p{color:#91a0b5;font-size:13px}.game-picker-three{grid-template-columns:repeat(3,minmax(0,1fr));max-width:920px;margin-bottom:22px}.game-choice{min-height:145px;align-items:center;text-align:center;justify-content:center}.game-choice-housie.selected{border-color:#3b91ef;box-shadow:0 0 0 2px #3b91ef35;background:#192c43}.game-choice-bingo.selected{border-color:#a56af1;box-shadow:0 0 0 2px #a56af135;background:#2a2041}.game-choice-doodle.selected{border-color:#3B82F6;box-shadow:0 0 0 2px #3B82F635;background:#142B4A}.game-choice-housie .choice-icon{background:#2376c933;color:#78b9ff}.game-choice-bingo .choice-icon{background:#8950d833;color:#c49aff}.game-choice-doodle .choice-icon{background:#2563EB33;color:#93C5FD}.game-choice small{font-size:11px;color:#91a0b5}.home-select{width:100%;background:var(--bg-input);border:1px solid var(--border);border-radius:9px;padding:12px;color:#f3f6fa}.doodle-game{display:flex;flex-direction:column;gap:18px}.doodle-heading{display:flex;justify-content:space-between;align-items:center;gap:14px}.doodle-heading h2{font:700 25px 'Space Grotesk';margin:5px 0}.doodle-timer{border:1px solid #2563EB;background:#102B50;color:#ffd36e;padding:10px 17px;border-radius:30px;font:700 18px 'Space Grotesk';font-variant-numeric:tabular-nums}.doodle-timer.urgent{color:#ff9b9b;border-color:#b84b4b;background:#421e27}.doodle-waiting,.doodle-round-result{background:linear-gradient(135deg,#172a42,#151f2e);border:1px solid #2d4a6d;border-radius:18px;padding:30px;text-align:center}.doodle-big-icon{font-size:48px;color:#60A5FA}.doodle-waiting h3,.doodle-round-result h3{font:700 23px 'Space Grotesk';margin:10px}.doodle-waiting p,.doodle-round-result p{color:#9eacc0;font-size:13px}.doodle-lobby-meta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:20px}.doodle-lobby-meta span{background:#22344b;border:1px solid #334d6c;border-radius:30px;padding:8px 13px;color:#c9d8ea;font-size:12px}.doodle-waiting .primary,.doodle-round-result .primary{min-width:190px;background:linear-gradient(90deg,#2563EB,#3B82F6);color:#17202d}.doodle-turn-banner{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;background:#182a40;border:1px solid #334e6d;border-radius:13px;padding:14px 17px}.doodle-turn-banner strong{color:#60A5FA}.doodle-turn-banner span{color:#b9c9dc;font-size:13px}.doodle-turn-banner b{color:#ffcf68;font-size:16px}.doodle-play-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,.9fr);gap:16px}.doodle-board-panel,.doodle-guess-panel,.doodle-scoreboard{background:var(--bg-card);border:1px solid var(--border);border-radius:17px;padding:15px;min-width:0}.drawing-wrap{display:flex;flex-direction:column;gap:12px}.drawing-canvas{width:100%;aspect-ratio:1000/620;display:block;background:#fff;border-radius:12px;touch-action:none}.drawing-canvas.can-draw{cursor:crosshair}.drawing-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.drawing-colors{display:flex;gap:8px;align-items:center}.color-dot{width:25px;height:25px;border:2px solid #63748a;border-radius:50%;padding:0}.color-dot.active{outline:2px solid #60A5FA;outline-offset:3px}.drawing-tools label{font-size:11px;color:#aab6c7;display:flex;align-items:center;gap:8px}.drawing-tools input{width:90px}.drawing-tools .outline{font-size:11px;padding:8px 11px}.doodle-guess-panel .section-heading{margin-bottom:12px}.doodle-guesses{display:flex;flex-direction:column;gap:11px;max-height:300px;overflow:auto}.doodle-guess-row{display:flex;align-items:center;gap:9px;padding:7px;border-radius:10px;background:#101a29}.doodle-guess-row .avatar{flex:0 0 34px}.doodle-guess-row strong{font-size:12px;display:block}.doodle-guess-row small{font-size:10px;color:#8ea1b8;display:block;margin-top:3px}.guess-check{margin-left:auto;color:#55dda1;font-size:20px;font-weight:900}.guess-form{display:flex;gap:7px;margin-top:14px}.guess-form input{min-width:0;flex:1;background:var(--bg-input);border:1px solid var(--border);border-radius:9px;padding:11px;color:#f3f6fa}.guess-form button{padding:10px 13px}.correct-note{color:#5de0a2;font-size:12px;font-weight:700}.doodle-round-result{padding:20px}.doodle-round-result h3 span{color:#60A5FA}.doodle-round-result ol{display:inline-block;text-align:left;color:#c7d4e4;font-size:13px;line-height:1.8}.doodle-score-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:9px}.doodle-score-item{display:flex;align-items:center;gap:8px;background:#101a29;border:1px solid #27384e;border-radius:10px;padding:9px;min-width:0}.doodle-score-item strong{font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}.doodle-score-item b{color:#60A5FA;font-size:13px}.doodle-score-item .avatar{width:29px;height:29px;flex:0 0 29px}
+@media(max-width:760px){.doodle-play-layout{grid-template-columns:1fr}.game-picker-three{grid-template-columns:1fr}.game-choice{min-height:105px}.home-intro{padding:28px 0 18px}.doodle-heading h2{font-size:21px}.doodle-turn-banner{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.doodle-board-panel,.doodle-guess-panel,.doodle-scoreboard{padding:10px}.drawing-tools{justify-content:center}.doodle-timer{font-size:15px;padding:8px 12px}.doodle-waiting{padding:22px 15px}}
+.doodle-ready-list{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin:0 auto 18px}.doodle-ready-list span{font-size:10px;border-radius:20px;padding:6px 9px}.doodle-ready-list .is-ready{background:#163c31;color:#75e3b1;border:1px solid #286e53}.doodle-ready-list .not-ready{background:#2c3440;color:#aebbd0;border:1px solid #45546a}
+.doodle-ready-list{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin:0 auto 18px}.doodle-ready-list span{font-size:10px;border-radius:20px;padding:6px 9px}.doodle-ready-list .is-ready{background:#163c31;color:#75e3b1;border:1px solid #286e53}.doodle-ready-list .not-ready{background:#2c3440;color:#aebbd0;border:1px solid #45546a}
+
+/* Doodle Detective drawing tools and playful guess feedback */
+.drawing-tools-expanded{justify-content:flex-start;align-items:center;padding:10px;background:#101a29;border:1px solid #2b3c52;border-radius:12px}
+.drawing-tool-actions{display:flex;gap:7px;flex-wrap:wrap}
+.drawing-tool-actions button{font-size:11px;padding:8px 11px;border-radius:8px}
+.drawing-tool-actions .tool-active{background:#2563EB;color:#17202d;border:1px solid #60A5FA;font-weight:800}
+.drawing-tools-expanded label b{color:#60A5FA;min-width:18px}
+.guess-feedback{font-size:13px;font-weight:800;padding:9px 11px;border-radius:9px;margin:12px 0 0}
+.guess-feedback.correct{color:#72e6b3;background:#14382d;border:1px solid #28694f}
+.guess-feedback.wrong{color:#ffaaaa;background:#43212a;border:1px solid #82404a}
+.round-times{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:12px 0 18px}
+.round-times span{background:#22344b;border:1px solid #3a5573;color:#d7e4f3;padding:7px 10px;border-radius:20px;font-size:11px}
+.doodle-leaderboard{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.doodle-rank-row{display:flex;align-items:center;gap:9px;background:#101a29;border:1px solid #27384e;border-radius:10px;padding:9px;min-width:0}
+.doodle-rank-row .rank-number{color:#60A5FA;min-width:25px}
+.doodle-rank-row .avatar{width:29px;height:29px;flex:0 0 29px}
+.doodle-rank-row strong{font-size:12px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.doodle-rank-row span:not(.avatar){font-size:10px;color:#a9b9cc;white-space:nowrap}
+.doodle-rank-row>b:last-child{font-size:11px;color:#60A5FA;white-space:nowrap}
+@media(max-width:560px){.drawing-tool-actions{width:100%}.drawing-tool-actions button{flex:1}.doodle-rank-row{gap:6px}.doodle-rank-row span:not(.avatar){font-size:9px}}
+
+.guess-private-note{font-size:11px;line-height:1.5;color:#a9bad0;background:#101a29;border:1px solid #2b3c53;border-radius:9px;padding:10px;margin:0 0 12px}
+.doodle-guess-panel .count-pill{font-size:10px;white-space:nowrap}
+
+
+/* =========================================================
+   LIGHT BLUE + MINT PARTY THEME — visual overrides only
+   ========================================================= */
+:root { color-scheme: dark; }
+html, body, #root {
+  min-height: 100%;
+  background: #071522;
+}
+body {
+  color: #F2FBFF;
+  background:
+    radial-gradient(ellipse at 50% -12%, rgba(35, 164, 218, .30), transparent 48%),
+    radial-gradient(ellipse at 0% 55%, rgba(39, 173, 190, .18), transparent 42%),
+    radial-gradient(ellipse at 100% 65%, rgba(39, 173, 190, .15), transparent 42%),
+    #071522;
+}
+.page { color: #F2FBFF; }
+.brand h1, .home-brand h1 { color: #F5FCFF; }
+.brand p, .home-brand p { color: #B5CFDA; }
+.home-brand {
+  justify-content: center;
+  text-align: center;
+  margin: 0 auto 8px;
+  gap: 0;
+}
+.home-brand .brand-avatar { display: none !important; }
+.home-brand::before {
+  content: "♕";
+  display: block;
+  color: #FFD52A;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 48px;
+  line-height: 1;
+  margin: 0 auto 8px;
+  text-shadow: 0 0 18px rgba(255, 213, 42, .24);
+}
+.home-brand { flex-direction: column; }
+.home-brand h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(25px, 4vw, 34px);
+  letter-spacing: -.8px;
+}
+.home-brand p { font-size: 13px; }
+.home-intro { padding: 34px 0 26px; }
+.home-intro .eyebrow, .eyebrow { color: #D68BFF; }
+.home-intro h2 { color: #F2FBFF; }
+.home-intro h2 em { color: #FFD52A; }
+.home-intro p { color: #A9C5D2; }
+
+/* Main game selection cards */
+.game-picker-three {
+  max-width: 920px;
+  gap: 16px;
+}
+.game-choice {
+  position: relative;
+  min-height: 150px;
+  padding: 20px 16px;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  gap: 9px;
+  color: #F2FBFF;
+  background: linear-gradient(145deg, #17445B, #102C40 72%);
+  border: 2px solid #287DA3;
+  border-radius: 23px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.05);
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.game-choice:hover {
+  transform: translateY(-3px);
+  border-color: #64D7E8;
+  box-shadow: 0 0 18px rgba(67, 205, 225, .22);
+}
+.game-choice.selected {
+  background: linear-gradient(145deg, #153B52, #0D2638 75%);
+  border-color: #5BCBE8;
+  box-shadow: 0 0 0 1px rgba(91, 220, 208, .20), 0 0 22px rgba(54, 184, 220, .24);
+}
+.game-choice-housie.selected { border-color: #42B7E8; }
+.game-choice-bingo.selected { border-color: #58C5E8; }
+.game-choice-doodle.selected {
+  border-color: #55E5B5;
+  box-shadow: 0 0 0 1px rgba(87,226,190,.20), 0 0 25px rgba(87,226,190,.24);
+}
+.choice-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  background: rgba(65, 177, 218, .20);
+  color: #9BE8F2;
+}
+.game-choice-housie .choice-icon { background: rgba(73, 193, 228, .16); color: #7BE7C5; }
+.game-choice-bingo .choice-icon { background: rgba(72, 190, 225, .17); color: #7CCFFF; }
+.game-choice-doodle .choice-icon { background: rgba(70, 218, 177, .16); color: #70E8C6; }
+.game-choice strong { color: #F2FBFF; font-size: 16px; }
+.game-choice small { color: #B9D1DC; font-size: 11px; }
+
+/* Home panels and form controls */
+.entry-grid { gap: 18px; }
+.panel, .doodle-board-panel, .doodle-guess-panel, .doodle-scoreboard {
+  background: linear-gradient(145deg, #123449, #0C2638);
+  border: 1px solid #24566E;
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.035);
+}
+.panel h3, .section-heading h3, .host-banner h2 { color: #F2FBFF; }
+.panel label, .drawing-tools label { color: #BBD5DF; }
+.panel input, .panel select, .home-select, .guess-form input, .interval-control select {
+  background: #0A1D2B;
+  color: #F2FBFF;
+  border: 1px solid #2D718A;
+}
+.panel input::placeholder, .guess-form input::placeholder { color: #927DAA; }
+.panel input:focus, .panel select:focus, .home-select:focus, .guess-form input:focus {
+  border-color: #55CBE8;
+  box-shadow: 0 0 0 3px rgba(85,203,232,.14);
+  outline: none;
+}
+.panel-icon, .host-icon, .player-icon {
+  background: rgba(68, 185, 218, .16);
+  color: #9BE8F2;
+}
+.primary, .bingo-button, .doodle-waiting .primary, .doodle-round-result .primary {
+  color: #FFF;
+  background: linear-gradient(100deg, #168BC4, #45C6E8);
+  border: 1px solid rgba(255,255,255,.12);
+  box-shadow: 0 7px 18px rgba(38, 166, 204, .24);
+}
+.primary:hover, .bingo-button:hover { filter: brightness(1.12); }
+.secondary {
+  color: #FFF;
+  background: linear-gradient(100deg, #167EA9, #36B8C9);
+}
+.outline, .ghost {
+  color: #E8F8FF;
+  background: #351653;
+  border: 1px solid #326A80;
+}
+.full { color: #FFF !important; }
+.full span { color: #9AF0D2; }
+
+/* Shared room and game surfaces */
+.topbar { color: #F2FBFF; }
+.status { color: #BBD5DF; }
+.status.running, .live-dot, .correct-note { color: #55E5AD; }
+.status.paused { color: #7BE7C5; }
+.host-banner {
+  background: linear-gradient(115deg, #16445D, #0D2A3E);
+  border: 1px solid #2B7A91;
+}
+.host-banner p, .passcode span { color: #D1BDE1; }
+.passcode { background: #0A1D2B; border-color: #2D718A; }
+.passcode strong, .current-number, .crown { color: #7BE7C5; }
+.passcode button { color: #9BE8F2; }
+.current-number { text-shadow: 0 0 28px rgba(255, 214, 74, .18); }
+.count-pill, .doodle-lobby-meta span, .round-times span {
+  background: #3A1B5A;
+  color: #F2E5FF;
+  border: 1px solid #326A80;
+}
+.player-row .avatar, .avatar {
+  background: #54267A;
+  color: #F0D9FF;
+}
+.called-grid span { background: #351653; color: #F4E9FF; }
+.called-grid span.latest { background: #9C36E5; color: #FFF; }
+
+/* Bingo and Housie boards */
+.bingo-head { color: #FFD65A; }
+.bingo-cell, .housie-cell {
+  background: #1C0B34;
+  border-color: #2D718A;
+  color: #F2FBFF;
+}
+.bingo-cell:hover, .housie-cell:hover { border-color: #55CBE8; }
+.bingo-cell.marked, .housie-cell.marked {
+  background: #245C4A;
+  border-color: #49D6A0;
+  color: #F1FFF8;
+}
+.bingo-cell.free { background: #512477; color: #FFD65A; border-color: #A14AD2; }
+.housie-ticket { background: #351653; }
+.housie-cell.blank { background: #160925; border-color: #351653; }
+.card-legend, .small-muted, .muted { color: #A9C5D2; }
+.legend-called { background: #2C9A70; }
+.legend-manual { background: #A94AF0; }
+.legend-free { background: #FFD65A; }
+.claim-button { color: #FFF; }
+.prize-list strong { color: #FFD65A; }
+
+/* Doodle Detective */
+.doodle-timer {
+  background: #3A185B;
+  border-color: #A849E5;
+  color: #FFD65A;
+}
+.doodle-timer.urgent { color: #FF9CA8; border-color: #FF647C; background: #48172E; }
+.doodle-waiting, .doodle-round-result {
+  background: linear-gradient(135deg, #3A185B, #210D3B);
+  border-color: #75409A;
+}
+.doodle-big-icon { color: #FFD65A; }
+.doodle-waiting p, .doodle-round-result p { color: #B9D1DC; }
+.doodle-turn-banner {
+  background: #351653;
+  border-color: #326A80;
+}
+.doodle-turn-banner strong, .doodle-round-result h3 span { color: #FFD65A; }
+.doodle-turn-banner span { color: #E4D4F0; }
+.doodle-turn-banner b { color: #FF9BE1; }
+.doodle-guess-row, .doodle-score-item, .doodle-rank-row, .guess-private-note {
+  background: #1A0A31;
+  border-color: #512477;
+  color: #F8EEFF;
+}
+.doodle-guess-row small, .doodle-rank-row span:not(.avatar) { color: #A9C5D2; }
+.guess-check { color: #55E5AD; }
+.doodle-score-item b, .doodle-rank-row .rank-number, .doodle-rank-row>b:last-child { color: #FFD65A; }
+.drawing-tools-expanded {
+  background: #1A0A31;
+  border-color: #2D718A;
+}
+.drawing-tool-actions .tool-active {
+  background: #9C36E5;
+  border-color: #D78BFF;
+  color: #FFF;
+}
+.drawing-tools-expanded label b { color: #FFD65A; }
+.color-dot.active { outline-color: #FF7AD9; }
+.guess-feedback.correct { color: #83F0C1; background: #123C32; border-color: #2B9B76; }
+.guess-feedback.wrong { color: #FFB1BC; background: #48172E; border-color: #A63B5B; }
+.doodle-ready-list .is-ready { background: #123C32; color: #83F0C1; border-color: #2B9B76; }
+.doodle-ready-list .not-ready { background: #351653; color: #BBD5DF; border-color: #326A80; }
+
+/* Feedback, winner and footer */
+.winner-panel { background: #2D1942; border-color: #A17A36; }
+.winner-panel h3 { color: #FFD65A; }
+.winner-panel p { color: #D9C8E8; }
+.toast { background: #123C32; border-color: #2B9B76; color: #A9F5D5; }
+.toast.error { background: #48172E; border-color: #A63B5B; color: #FFB1BC; }
+.game-footer, .footnote { color: #927DAA; }
+
+@media(max-width:760px) {
+  .home-brand::before { font-size: 42px; }
+  .game-picker-three { grid-template-columns: 1fr; max-width: 440px; }
+  .game-choice { min-height: 118px; }
+}
+@media(max-width:560px) {
+  .home-intro { padding: 26px 0 20px; }
+  .home-brand h1 { font-size: 25px; }
+}
+
+/* =========================================================
+   DEEP NAVY + TEAL + MINT THEME — final overrides
+   Inspired by the supplied teal-blue reference screenshot.
+   ========================================================= */
+:root {
+  --bg-main: #061522;
+  --bg-card: #123449;
+  --bg-card-hover: #19465B;
+  --bg-input: #091D2B;
+  --primary: #168BC4;
+  --primary-light: #45C6E8;
+  --primary-hover: #117AAE;
+  --text-main: #F2FBFF;
+  --text-muted: #A9C5D2;
+  --border: #24566E;
+  --success: #55DDAF;
+  --danger: #FF647C;
+}
+
+html, body, #root { min-height: 100%; background: #061522; }
+body {
+  color: #F2FBFF;
+  background:
+    radial-gradient(ellipse at 50% -15%, rgba(44,166,205,.20), transparent 48%),
+    radial-gradient(ellipse at 0% 55%, rgba(44,190,180,.10), transparent 42%),
+    #061522;
+}
+.eyebrow { color: #55CBE8 !important; }
+.home-intro h2 em { color: #45C6E8 !important; }
+
+/* Cards, panels and borders */
+.panel, .doodle-board-panel, .doodle-guess-panel, .doodle-scoreboard,
+.current-panel, .players-panel, .winner-panel {
+  background: linear-gradient(145deg, #123449, #0D293B) !important;
+  border: 1px solid #24566E !important;
+  box-shadow: 0 12px 32px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.035);
+}
+.game-choice {
+  background: linear-gradient(145deg, #123449, #0D293B) !important;
+  border: 1px solid #24566E !important;
+  color: #F2FBFF !important;
+}
+.game-choice.selected, .game-choice-housie.selected, .game-choice-bingo.selected,
+.game-choice-doodle.selected {
+  background: linear-gradient(145deg, #17445B, #103247) !important;
+  border-color: #45C6E8 !important;
+  box-shadow: 0 0 0 1px rgba(69,198,232,.20), 0 0 22px rgba(54,184,220,.16) !important;
+}
+.choice-icon, .game-choice-housie .choice-icon, .game-choice-bingo .choice-icon,
+.game-choice-doodle .choice-icon, .panel-icon, .host-icon, .player-icon {
+  background: rgba(65,177,218,.18) !important;
+  color: #9BE8F2 !important;
+}
+
+/* Form fields and buttons */
+.panel input, .panel select, .home-select, .guess-form input,
+.interval-control select, .drawing-tools input {
+  background: #091D2B !important;
+  color: #F2FBFF !important;
+  border: 1px solid #2D718A !important;
+}
+.panel input::placeholder, .guess-form input::placeholder { color: #91AFC0 !important; }
+.panel input:focus, .panel select:focus, .home-select:focus, .guess-form input:focus {
+  border-color: #55CBE8 !important;
+  box-shadow: 0 0 0 3px rgba(85,203,232,.14) !important;
+  outline: none;
+}
+.primary, .bingo-button, .doodle-waiting .primary, .doodle-round-result .primary {
+  color: #FFFFFF !important;
+  background: linear-gradient(100deg, #168BC4, #45C6E8) !important;
+  border: 1px solid rgba(255,255,255,.12) !important;
+  box-shadow: 0 7px 18px rgba(38,166,204,.22);
+}
+.secondary {
+  color: #FFFFFF !important;
+  background: linear-gradient(100deg, #167EA9, #36B8C9) !important;
+}
+.outline, .ghost {
+  color: #E8F8FF !important;
+  background: #123449 !important;
+  border: 1px solid #326A80 !important;
+}
+.full, .full span { color: #FFFFFF !important; }
+.full span { color: #A4F2D9 !important; }
+
+/* Room header, number and side information */
+.host-banner {
+  background: linear-gradient(115deg, #16445D, #0D2A3E) !important;
+  border: 1px solid #2B7A91 !important;
+}
+.host-banner p, .passcode span, .panel label, .drawing-tools label { color: #BBD5DF !important; }
+.passcode { background: #091D2B !important; border-color: #2D718A !important; }
+.passcode strong, .current-number, .crown { color: #7BE7C5 !important; }
+.current-number { text-shadow: 0 0 28px rgba(69,198,232,.18) !important; }
+.count-pill, .doodle-lobby-meta span, .round-times span {
+  background: #17445B !important;
+  color: #E8F8FF !important;
+  border: 1px solid #326A80 !important;
+}
+.avatar, .player-row .avatar { background: #1C5268 !important; color: #DDF8FF !important; }
+.called-grid span { background: #17445B !important; color: #F2FBFF !important; }
+.called-grid span.latest { background: #168BC4 !important; color: #FFFFFF !important; }
+
+/* Housie and Bingo number boards */
+.bingo-head { color: #7BE7C5 !important; }
+.bingo-cell, .housie-cell {
+  background: #0D2638 !important;
+  border-color: #2D718A !important;
+  color: #F2FBFF !important;
+}
+.bingo-cell:hover, .housie-cell:hover { border-color: #55CBE8 !important; }
+.bingo-cell.marked, .housie-cell.marked {
+  background: #17664F !important;
+  border-color: #55DDAF !important;
+  color: #F1FFF8 !important;
+}
+.bingo-cell.free { background: #17445B !important; color: #7BE7C5 !important; border-color: #45AFC8 !important; }
+.housie-ticket { background: #123449 !important; }
+.housie-cell.blank { background: #0A1D2B !important; border-color: #15384B !important; }
+.legend-called { background: #2C9A70 !important; }
+.legend-manual { background: #45B8E2 !important; }
+.legend-free { background: #7BE7C5 !important; }
+.prize-list strong { color: #7BE7C5 !important; }
+
+/* Doodle Detective panels and controls */
+.doodle-timer {
+  background: #10384B !important;
+  border-color: #45C6E8 !important;
+  color: #7BE7C5 !important;
+}
+.doodle-timer.urgent { color: #FF9CA8 !important; border-color: #FF647C !important; background: #48172E !important; }
+.doodle-waiting, .doodle-round-result {
+  background: linear-gradient(135deg, #16445D, #0D293B) !important;
+  border-color: #2B7A91 !important;
+}
+.doodle-big-icon { color: #7BE7C5 !important; }
+.doodle-turn-banner { background: #123449 !important; border-color: #326A80 !important; }
+.doodle-turn-banner strong, .doodle-round-result h3 span { color: #7BE7C5 !important; }
+.doodle-turn-banner span { color: #C4DDE7 !important; }
+.doodle-turn-banner b { color: #55CBE8 !important; }
+.doodle-guess-row, .doodle-score-item, .doodle-rank-row, .guess-private-note {
+  background: #0D2638 !important;
+  border-color: #24566E !important;
+  color: #F2FBFF !important;
+}
+.doodle-guess-row small, .doodle-rank-row span:not(.avatar) { color: #A9C5D2 !important; }
+.guess-check, .correct-note { color: #55DDAF !important; }
+.doodle-score-item b, .doodle-rank-row .rank-number, .doodle-rank-row>b:last-child { color: #7BE7C5 !important; }
+.drawing-tools-expanded { background: #0D2638 !important; border-color: #24566E !important; }
+.drawing-tool-actions .tool-active { background: #168BC4 !important; border-color: #55CBE8 !important; color: #FFFFFF !important; }
+.drawing-tools-expanded label b { color: #7BE7C5 !important; }
+.color-dot.active { outline-color: #55CBE8 !important; }
+
+/* Status, feedback and winner */
+.status.running, .live-dot { color: #55DDAF !important; }
+.status.paused { color: #7BE7C5 !important; }
+.guess-feedback.correct, .doodle-ready-list .is-ready {
+  color: #83F0C1 !important; background: #123C32 !important; border-color: #2B9B76 !important;
+}
+.guess-feedback.wrong { color: #FFB1BC !important; background: #48172E !important; border-color: #A63B5B !important; }
+.doodle-ready-list .not-ready { background: #17445B !important; color: #BBD5DF !important; border-color: #326A80 !important; }
+.winner-panel { background: linear-gradient(145deg,#16445D,#0D293B) !important; border-color: #45AFC8 !important; }
+.winner-panel h3 { color: #7BE7C5 !important; }
+.winner-panel p { color: #BBD5DF !important; }
+.toast { background: #123C32 !important; border-color: #2B9B76 !important; color: #A9F5D5 !important; }
+.toast.error { background: #48172E !important; border-color: #A63B5B !important; color: #FFB1BC !important; }
+.game-footer, .footnote { color: #7897A8 !important; }
+
+/* Custom illustrated game icons */
+
+.game-choice {
+  position: relative;
+}
+
+.choice-icon {
+  width: 100px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  background: transparent !important;
+  border-radius: 0;
+}
+
+.choice-icon svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 3px 7px rgba(0,0,0,.25));
+}
+
+.icon-housie {
+  color: #FF922E;
+}
+
+.icon-bingo {
+  color: #39BDF8;
+}
+
+.icon-doodle {
+  color: #FFD52E;
+}
+
+.new-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #FFD52E;
+  color: #101820;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 900;
+  transform: rotate(-5deg);
+}
+
+.game-choice:hover .choice-icon {
+  transform: translateY(-4px);
+  transition: transform .2s ease;
+}
+
+/* Remove solid background boxes behind game icons */
+.game-choice .choice-icon {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  width: 125px;
+  height: 95px;
+  border-radius: 0;
+  font-size: 0;
+}
+
+/* Remove the New badge from Doodle Detective */
+.game-choice-doodle::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Keep game icons visually clean */
+.game-choice .choice-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: transparent;
+}
+
+/* Doodle Detective: private 15-second word selection phase */
+.doodle-word-selection{background:linear-gradient(135deg,#123449,#152b3d);border:1px solid #326a80;border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:20px}
+.word-selection-heading{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.word-selection-heading h3,.word-selection-waiting h3{font:700 22px 'Space Grotesk';margin:7px 0;color:#eaf8fc}
+.word-selection-heading p,.word-selection-waiting p{font-size:13px;color:#bfd5df;margin:0}
+.word-selection-countdown{font:700 25px 'Space Grotesk';font-variant-numeric:tabular-nums;color:#7be7c5;background:#0d2634;border:1px solid #326a80;border-radius:30px;padding:10px 17px;white-space:nowrap}
+.doodle-word-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.doodle-word-option{display:flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:12px;border:1px solid #326a80;border-radius:12px;background:#17394d;color:#eaf8fc;font:600 15px 'Space Grotesk';cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.doodle-word-option:hover{border-color:#7be7c5;transform:translateY(-1px)}
+.doodle-word-option.selected{background:#164b50;border:2px solid #7be7c5;color:#a8f5dc}
+.doodle-word-option span{font-weight:900}
+.word-selection-actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.word-selection-actions button{min-width:150px}
+.word-selection-waiting{text-align:center;padding:25px 10px}
+@media(max-width:600px){.doodle-word-selection{padding:16px}.doodle-word-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.word-selection-heading{align-items:flex-start}.word-selection-heading h3{font-size:19px}.word-selection-countdown{font-size:19px;padding:8px 12px}.word-selection-actions{display:grid;grid-template-columns:1fr 1fr}.word-selection-actions button{min-width:0}}
+
+/* Doodle live results: canvas and guess input on the left, player status on the right. */
+.doodle-play-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(230px,.85fr);gap:16px;align-items:start}
+.doodle-left-column{display:flex;flex-direction:column;gap:12px;min-width:0}
+.doodle-live-guess-form{margin-top:0}
+.doodle-guess-panel{min-width:0}
+.doodle-guess-row.guessed-correctly{border:1px solid #35D69A55;background:#12372f}
+.doodle-guess-row small{line-height:1.35}
+.guess-correct-mark{margin-left:auto;color:#35D69A;font-size:19px;font-weight:900}
+.round-times span{background:#12372f;border-color:#286e53;color:#b9f3d8}
+@media(max-width:760px){.doodle-play-layout{grid-template-columns:minmax(0,1fr)}.doodle-guess-panel{order:2}.doodle-left-column{order:1}}
+
+/* =========================================================
+   PLAYFUL PARTY THEME — visual-only overrides
+   Keeps existing game logic, layouts and interactions intact.
+   ========================================================= */
+:root {
+  --bg-main: #FFF8EF;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #FFF0DF;
+  --bg-input: #FFFCF7;
+  --primary: #FF6B5F;
+  --primary-light: #FF927D;
+  --primary-hover: #E9544B;
+  --text-main: #27324A;
+  --text-muted: #727B8E;
+  --border: #F0DCCB;
+  --success: #20A879;
+  --danger: #E34E62;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text-main);
+  background: var(--bg-main);
+}
+body {
+  background: radial-gradient(circle at 8% 4%, #FFE2B8 0, transparent 28%),
+              radial-gradient(circle at 94% 12%, #D8F5F0 0, transparent 25%),
+              #FFF8EF !important;
+  color: #27324A !important;
+}
+.page { color: #27324A; }
+.brand-icon { background: linear-gradient(135deg,#FF796C,#FFB84D) !important; color:#fff !important; box-shadow:0 8px 22px #FF927D40 !important; }
+.brand h1,.hero h2,.home-intro h2,.panel h3,.section-heading h3,.host-banner h2,.doodle-word-selection h3 { color:#27324A !important; }
+.brand p,.muted,.hero p,.home-intro p,.panel>p,.small-muted,.game-choice small,.footnote,.game-footer { color:#778095 !important; }
+.eyebrow { color:#E96B5E !important; }
+.hero h2 em,.home-intro h2 em { color:#FF796C !important; }
+.panel,.game-choice,.doodle-word-selection,.doodle-guess-panel,.doodle-score-panel,.doodle-canvas-panel,.doodle-tool-panel {
+  background:#FFFFFF !important;
+  border:1px solid #F0DCCB !important;
+  color:#27324A !important;
+  border-radius:22px !important;
+  box-shadow:0 12px 30px rgba(104,75,48,.08) !important;
+}
+.game-choice { position:relative; overflow:hidden; }
+.game-choice:hover { background:#FFF7ED !important; border-color:#FFC7A7 !important; transform:translateY(-3px); }
+.game-choice.selected { background:#FFF1E8 !important; border:2px solid #FF796C !important; box-shadow:0 0 0 4px #FF796C20 !important; }
+.game-choice strong { color:#27324A !important; }
+.game-choice small { color:#778095 !important; }
+.game-choice-housie .choice-icon { background:#FFF0D7 !important; border-radius:18px !important; }
+.game-choice-bingo .choice-icon { background:#DFF4FF !important; border-radius:18px !important; }
+.game-choice-doodle .choice-icon { background:#E0F6EB !important; border-radius:18px !important; }
+.game-choice-housie .choice-icon svg * { stroke:#F28A32 !important; }
+.game-choice-housie .choice-icon svg text { fill:#F28A32 !important; stroke:none !important; }
+.game-choice-bingo .choice-icon svg * { stroke:#259FD1 !important; }
+.game-choice-bingo .choice-icon svg text { fill:#259FD1 !important; stroke:none !important; }
+.game-choice-doodle .choice-icon svg * { stroke:#20A879 !important; }
+.primary,.bingo-button,.secondary,.word-selection-actions button.primary,.doodle-word-selection button.primary {
+  background:linear-gradient(135deg,#FF796C,#FF9B68) !important;
+  color:#FFFFFF !important;
+  border:0 !important;
+  box-shadow:0 7px 16px #FF796C35 !important;
+}
+.primary:hover,.bingo-button:hover,.secondary:hover { filter:brightness(.97); transform:translateY(-1px); }
+.outline,.ghost { background:#FFF3E8 !important; border:1px solid #F0DCCB !important; color:#536078 !important; }
+.panel label,.interval-control label { color:#59657B !important; }
+.panel input,.interval-control select,.home-select,.guess-form input,.doodle-live-guess-form input {
+  background:#FFFCF7 !important; border:1px solid #EBD8C7 !important; color:#27324A !important; border-radius:13px !important;
+}
+.panel input::placeholder,.guess-form input::placeholder,.doodle-live-guess-form input::placeholder { color:#A0A6B2 !important; }
+.panel input:focus,.panel select:focus,.home-select:focus,.guess-form input:focus,.doodle-live-guess-form input:focus { border-color:#FF927D !important; box-shadow:0 0 0 3px #FF927D22 !important; }
+.host-banner { background:linear-gradient(120deg,#FFF0D9,#FFE5E1) !important; border:1px solid #F2D7C2 !important; border-radius:22px !important; }
+.host-banner p,.host-banner .status { color:#778095 !important; }
+.passcode { background:#FFFFFF !important; border:1px solid #F0DCCB !important; }
+.passcode strong { color:#E96B5E !important; }
+.passcode span { color:#778095 !important; }
+.status.running,.live-dot { color:#20A879 !important; }
+.status.paused { color:#D88A27 !important; }
+.current-number { color:#FF796C !important; text-shadow:0 8px 28px #FF796C25 !important; }
+.host-controls,.player-message { border-color:#F0DCCB !important; }
+.bingo-head { color:#269FCF !important; }
+.bingo-cell { background:#F7FBFF !important; border:1px solid #D8E8F0 !important; color:#27324A !important; }
+.bingo-cell:hover { border-color:#269FCF !important; }
+.bingo-cell.marked { background:#DDF5E9 !important; border-color:#20A879 !important; color:#167C59 !important; }
+.bingo-cell.free { background:#FFF0D7 !important; color:#C57920 !important; border-color:#F3D39D !important; }
+.housie-ticket { background:#FFF0D7 !important; }
+.housie-cell { background:#FFFFFF !important; border-color:#EBD8C7 !important; color:#27324A !important; }
+.called-grid span { background:#F2F5FA !important; color:#536078 !important; }
+.called-grid span.latest { background:#FF796C !important; color:#FFFFFF !important; }
+.count-pill { background:#FFF0D7 !important; color:#A96620 !important; }
+.avatar { background:#DFF2F8 !important; color:#277F9C !important; border-radius:50% !important; }
+.crown { color:#E6A52B !important; }
+.winner-panel { background:#E5F7EC !important; border:1px solid #B8E7CC !important; color:#176B4D !important; }
+.winner-panel p { color:#438568 !important; }
+.toast { background:#E5F7EC !important; border-color:#B8E7CC !important; color:#176B4D !important; }
+.toast.error { background:#FFF0F0 !important; border-color:#F3C2C7 !important; color:#B43F50 !important; }
+.switch span { background:#CBD2DC !important; }
+.switch input:checked+span { background:#20A879 !important; }
+.doodle-word-selection { background:linear-gradient(135deg,#FFF4E8,#FFF9F2) !important; border-color:#F0DCCB !important; }
+.word-selection-heading h3,.word-selection-waiting h3 { color:#27324A !important; }
+.word-selection-heading p,.word-selection-waiting p { color:#778095 !important; }
+.word-selection-countdown { color:#FFFFFF !important; background:#FF796C !important; border-color:#FF796C !important; }
+.doodle-word-option { background:#FFFFFF !important; border:1px solid #EBD8C7 !important; color:#27324A !important; border-radius:14px !important; }
+.doodle-word-option:hover { background:#FFF4E8 !important; border-color:#FF927D !important; }
+.doodle-word-option.selected { background:#E4F7EC !important; border:2px solid #20A879 !important; color:#167C59 !important; }
+.doodle-turn-banner { background:#FFF0D7 !important; border-color:#F2D39E !important; color:#80531C !important; }
+.doodle-turn-banner strong,.doodle-round-result h3 span { color:#D47B24 !important; }
+.doodle-turn-banner span { color:#80531C !important; }
+.doodle-turn-banner b { color:#E96B5E !important; }
+.doodle-timer { color:#E96B5E !important; background:#FFF0E9 !important; border-color:#FFC7B6 !important; }
+.doodle-timer.urgent { color:#C83E53 !important; border-color:#E99AA5 !important; background:#FFF0F2 !important; }
+.doodle-guess-row,.doodle-score-item,.doodle-rank-row,.guess-private-note { background:#FFF9F3 !important; border-color:#F0DCCB !important; color:#27324A !important; }
+.doodle-guess-row small,.doodle-rank-row span:not(.avatar) { color:#778095 !important; }
+.guess-check,.correct-note,.guess-correct-mark { color:#20A879 !important; }
+.doodle-score-item b,.doodle-rank-row .rank-number,.doodle-rank-row>b:last-child { color:#E96B5E !important; }
+.doodle-guess-row.guessed-correctly { background:#E7F7EE !important; border-color:#B8E7CC !important; }
+.guess-feedback.correct,.doodle-ready-list .is-ready { color:#167C59 !important; background:#E5F7EC !important; border-color:#B8E7CC !important; }
+.guess-feedback.wrong { color:#B43F50 !important; background:#FFF0F2 !important; border-color:#F3C2C7 !important; }
+.doodle-ready-list .not-ready { background:#F2F5FA !important; color:#68748A !important; border-color:#DCE2EA !important; }
+.round-times span { background:#E5F7EC !important; border-color:#B8E7CC !important; color:#167C59 !important; }
+.doodle-play-layout { gap:18px; }
+/* Keep the actual drawing surface white for clear, natural drawing. */
+canvas,.doodle-canvas, .drawing-canvas { background:#FFFFFF !important; }
+.game-footer { color:#9299A8 !important; }
+@media(max-width:600px) {
+  .page { padding:20px 14px 26px !important; }
+  .hero { padding:48px 0 30px !important; }
+  .game-choice { border-radius:18px !important; }
+  .panel { border-radius:18px !important; }
+}
+
+/* =========================================================
+   PLAYFUL PARTY CARTOON THEME — visual-only redesign
+   Keeps all game logic and component structure unchanged.
+   ========================================================= */
+:root { color-scheme: light; }
+html, body, #root { min-height:100%; background:#FFF8E9 !important; }
+body {
+  color:#26304A !important;
+  background:
+    radial-gradient(circle at 8% 12%, #FFE2A8 0 5.5rem, transparent 5.6rem),
+    radial-gradient(circle at 94% 19%, #D9F3F0 0 6.5rem, transparent 6.6rem),
+    radial-gradient(circle at 85% 88%, #E8DDFE 0 7rem, transparent 7.1rem),
+    #FFF8E9 !important;
+  font-family:'Nunito', 'Trebuchet MS', system-ui, sans-serif !important;
+}
+.page { color:#26304A !important; }
+.home-page { max-width:1120px !important; }
+.brand h1,.home-brand h1 { color:#26304A !important; font-weight:1000 !important; letter-spacing:-1.2px !important; }
+.brand p,.home-brand p { color:#69738A !important; font-weight:700 !important; }
+.home-brand { margin-bottom:10px !important; }
+.home-brand::before { content:'✦'; color:#FF9B42 !important; font-size:54px !important; text-shadow:3px 4px 0 #F9D69A !important; }
+.home-intro { padding:34px 0 25px !important; }
+.home-intro .eyebrow,.eyebrow { color:#7960C9 !important; font-weight:1000 !important; letter-spacing:2px !important; }
+.home-intro h2 { color:#26304A !important; font-weight:1000 !important; letter-spacing:-1.5px !important; }
+.home-intro h2 em { color:#FF765F !important; }
+.home-intro p { color:#69738A !important; font-weight:650 !important; }
+.game-picker-three { max-width:960px !important; gap:18px !important; }
+.game-choice {
+  min-height:176px !important; border:3px solid #26304A !important; border-radius:27px !important;
+  background:#FFFFFF !important; color:#26304A !important; box-shadow:0 7px 0 #26304A !important;
+  transition:transform .16s ease, box-shadow .16s ease !important;
+}
+.game-choice:hover { transform:translateY(-5px) rotate(-1deg) !important; box-shadow:0 12px 0 #26304A !important; border-color:#26304A !important; }
+.game-choice.selected { background:#FFF0C9 !important; border-color:#26304A !important; box-shadow:0 7px 0 #FF9B42, 0 0 0 4px #FFCF79 !important; }
+.game-choice .choice-icon { width:76px !important; height:76px !important; border:2px solid #26304A !important; border-radius:24px !important; box-shadow:3px 4px 0 #26304A !important; }
+.game-choice-housie .choice-icon { background:#FFE4B5 !important; }
+.game-choice-bingo .choice-icon { background:#DDF3FF !important; }
+.game-choice-doodle .choice-icon { background:#DFF6E9 !important; }
+.game-choice strong,.game-choice h3 { color:#26304A !important; font-weight:1000 !important; }
+.game-choice small { color:#6D7890 !important; font-weight:700 !important; }
+.panel,.doodle-board-panel,.doodle-guess-panel,.doodle-scoreboard {
+  background:#FFFFFF !important; color:#26304A !important; border:2px solid #26304A !important;
+  border-radius:23px !important; box-shadow:0 5px 0 #26304A !important;
+}
+.panel h3,.section-heading h3,.doodle-heading h2 { color:#26304A !important; font-weight:1000 !important; }
+.panel-icon { border:2px solid #26304A !important; box-shadow:3px 4px 0 #26304A !important; border-radius:20px !important; }
+.host-icon { background:#FFE5B9 !important; color:#E27C35 !important; }
+.player-icon { background:#DFF3FF !important; color:#388DB8 !important; }
+.panel label,.interval-control label { color:#56617A !important; font-weight:800 !important; }
+.panel input,.interval-control select,.home-select,.guess-form input,.doodle-live-guess-form input {
+  background:#FFFCF7 !important; color:#26304A !important; border:2px solid #D8DCE7 !important; border-radius:14px !important;
+}
+.panel input:focus,.panel select:focus,.home-select:focus,.guess-form input:focus,.doodle-live-guess-form input:focus { border-color:#8A70DC !important; box-shadow:0 0 0 4px #8A70DC22 !important; }
+.primary,.secondary,.bingo-button,.word-selection-actions button.primary,.doodle-word-selection button.primary {
+  background:#FF765F !important; color:#FFFFFF !important; border:2px solid #26304A !important;
+  border-radius:15px !important; box-shadow:0 4px 0 #26304A !important; font-weight:1000 !important;
+}
+.secondary { background:#70CBB5 !important; color:#173E3B !important; }
+.primary:hover,.secondary:hover,.bingo-button:hover { transform:translateY(-2px) !important; filter:brightness(1.04) !important; }
+.outline,.ghost { background:#F3EDFF !important; border:2px solid #C9B8F3 !important; color:#5D4C9C !important; border-radius:13px !important; }
+.host-banner { background:#FFF0C9 !important; border:2px solid #E9BD66 !important; border-radius:20px !important; }
+.host-banner p,.host-banner .status,.muted { color:#737C90 !important; }
+.passcode { background:#FFFFFF !important; border:2px dashed #FF9B42 !important; border-radius:16px !important; }
+.passcode strong { color:#E96B55 !important; }
+.passcode span { color:#737C90 !important; }
+.status.running,.live-dot { color:#229B7B !important; }
+.current-number { color:#FF765F !important; text-shadow:3px 4px 0 #FFE0B7 !important; }
+.bingo-head { color:#368FB9 !important; }
+.bingo-cell { background:#F7FBFF !important; border:2px solid #D4E7F0 !important; color:#26304A !important; border-radius:10px !important; }
+.bingo-cell.marked { background:#DDF6E9 !important; border-color:#70CBB5 !important; color:#167C59 !important; }
+.bingo-cell.free { background:#FFF0C9 !important; color:#A96B1F !important; border-color:#EFCB83 !important; }
+.housie-ticket { background:#FFF0C9 !important; border:2px solid #E6BD72 !important; border-radius:16px !important; }
+.housie-cell { background:#FFFFFF !important; border-color:#E8D8BE !important; color:#26304A !important; }
+.called-grid span { background:#F3F5FA !important; color:#536078 !important; border-radius:10px !important; }
+.called-grid span.latest { background:#FF765F !important; color:#FFFFFF !important; }
+.count-pill { background:#FFF0C9 !important; color:#A96620 !important; border:1px solid #EFCB83 !important; }
+.avatar { background:#DDF3FF !important; color:#277F9C !important; border:1px solid #B8DDEA !important; }
+.crown { color:#E6A52B !important; }
+.winner-panel { background:#E5F7EC !important; border:2px solid #70CBB5 !important; border-radius:22px !important; color:#176B4D !important; box-shadow:0 5px 0 #70CBB5 !important; }
+.winner-panel p { color:#438568 !important; }
+.toast { background:#E5F7EC !important; border:2px solid #70CBB5 !important; color:#176B4D !important; border-radius:14px !important; }
+.toast.error { background:#FFF0F0 !important; border-color:#F3A7AE !important; color:#B43F50 !important; }
+.switch span { background:#CBD2DC !important; }
+.switch input:checked+span { background:#70CBB5 !important; }
+.doodle-word-selection,.doodle-waiting,.doodle-round-result { background:#FFF5DC !important; border:2px solid #E9BD66 !important; border-radius:23px !important; box-shadow:0 5px 0 #E9BD66 !important; }
+.word-selection-heading h3,.word-selection-waiting h3,.doodle-waiting h3,.doodle-round-result h3 { color:#26304A !important; }
+.word-selection-heading p,.word-selection-waiting p,.doodle-waiting p,.doodle-round-result p { color:#737C90 !important; }
+.word-selection-countdown { color:#FFFFFF !important; background:#FF765F !important; border:2px solid #26304A !important; box-shadow:0 3px 0 #26304A !important; }
+.doodle-word-option { background:#FFFFFF !important; border:2px solid #D8DCE7 !important; color:#26304A !important; border-radius:15px !important; box-shadow:0 3px 0 #D8DCE7 !important; }
+.doodle-word-option:hover { background:#FFF0C9 !important; border-color:#FF9B42 !important; }
+.doodle-word-option.selected { background:#DFF6E9 !important; border:2px solid #70CBB5 !important; color:#167C59 !important; box-shadow:0 3px 0 #70CBB5 !important; }
+.doodle-turn-banner { background:#FFF0C9 !important; border:2px solid #E9BD66 !important; border-radius:16px !important; color:#80531C !important; }
+.doodle-turn-banner strong,.doodle-round-result h3 span { color:#D47B24 !important; }
+.doodle-turn-banner span { color:#80531C !important; }
+.doodle-turn-banner b,.doodle-timer { color:#E96B5E !important; }
+.doodle-timer { background:#FFF0E9 !important; border:2px solid #FFC7B6 !important; border-radius:16px !important; }
+.doodle-timer.urgent { color:#C83E53 !important; border-color:#E99AA5 !important; background:#FFF0F2 !important; }
+.doodle-guess-row,.doodle-score-item,.doodle-rank-row { background:#F8FAFF !important; border:1px solid #E0E5F0 !important; color:#26304A !important; border-radius:13px !important; }
+.doodle-guess-row small,.doodle-rank-row span:not(.avatar) { color:#737C90 !important; }
+.guess-check,.correct-note,.guess-correct-mark { color:#20A879 !important; }
+.doodle-score-item b,.doodle-rank-row .rank-number,.doodle-rank-row>b:last-child { color:#E96B5E !important; }
+.doodle-guess-row.guessed-correctly { background:#E7F7EE !important; border-color:#B8E7CC !important; }
+.guess-feedback.correct,.doodle-ready-list .is-ready { color:#167C59 !important; background:#E5F7EC !important; border-color:#B8E7CC !important; }
+.guess-feedback.wrong { color:#B43F50 !important; background:#FFF0F2 !important; border-color:#F3C2C7 !important; }
+.doodle-ready-list .not-ready { background:#F2F5FA !important; color:#68748A !important; border-color:#DCE2EA !important; }
+.round-times span { background:#E5F7EC !important; border-color:#B8E7CC !important; color:#167C59 !important; }
+.doodle-play-layout { gap:18px !important; }
+.drawing-tools-expanded { background:#FFF7E8 !important; border:1px solid #E9DCC7 !important; border-radius:14px !important; }
+.drawing-tool-actions .tool-active { background:#8A70DC !important; color:#FFFFFF !important; border-color:#6F55C2 !important; }
+.guess-private-note { background:#FFF9F3 !important; border-color:#F0DCCB !important; color:#69738A !important; }
+canvas,.doodle-canvas,.drawing-canvas { background:#FFFFFF !important; border:2px solid #D9DDE8 !important; border-radius:16px !important; }
+.game-footer { color:#9299A8 !important; }
+@media(max-width:760px) {
+  .game-choice { min-height:145px !important; }
+  .panel,.doodle-board-panel,.doodle-guess-panel,.doodle-scoreboard { border-radius:19px !important; }
+}
+@media(max-width:600px) {
+  .page { padding:20px 14px 26px !important; }
+  .home-intro { padding:26px 0 20px !important; }
+  .game-choice { border-radius:21px !important; }
+}
+
+/* =========================================================
+   PLAYFUL PARTY — darker, punchier cartoon refresh
+   Keeps all game layouts and behaviour unchanged.
+   ========================================================= */
+:root {
+  --bg-main: #17152B;
+  --bg-card: #25213F;
+  --bg-card-hover: #302950;
+  --bg-input: #17152B;
+  --primary: #FF6B6B;
+  --primary-light: #FF8B68;
+  --primary-hover: #F05265;
+  --text-main: #FFF9F0;
+  --text-muted: #C8C2DC;
+  --border: #51466E;
+  --success: #55D6A3;
+  --danger: #FF6B7A;
+}
+html, body, #root { background:#17152B !important; color:#FFF9F0 !important; }
+body {
+  background:
+    radial-gradient(ellipse at 8% 4%, rgba(53,174,218,.25), transparent 32%),
+    radial-gradient(ellipse at 92% 14%, rgba(255,126,92,.20), transparent 30%),
+    radial-gradient(ellipse at 82% 88%, rgba(151,103,224,.22), transparent 34%),
+    radial-gradient(ellipse at 12% 88%, rgba(55,205,164,.16), transparent 30%),
+    #17152B !important;
+  color:#FFF9F0 !important;
+}
+.page { color:#FFF9F0 !important; }
+.brand h1,.home-brand h1,.hero h2,.home-intro h2,.panel h3,.section-heading h3,.host-banner h2,.doodle-heading h2 { color:#FFF9F0 !important; }
+.brand p,.home-brand p,.hero p,.home-intro p,.muted,.panel>p,.small-muted,.footnote,.game-footer { color:#C8C2DC !important; }
+.home-brand::before { color:#FFC857 !important; text-shadow:3px 4px 0 #6B4D85 !important; }
+.home-intro .eyebrow,.eyebrow { color:#FFC857 !important; }
+.home-intro h2 em,.hero h2 em { color:#FF7A78 !important; }
+.panel,.doodle-board-panel,.doodle-guess-panel,.doodle-scoreboard {
+  background:linear-gradient(145deg,#292442,#211D38) !important;
+  border:2px solid #5A4D78 !important;
+  color:#FFF9F0 !important;
+  box-shadow:0 7px 0 #100E20, 0 16px 35px rgba(0,0,0,.22) !important;
+}
+.panel label,.interval-control label { color:#E5DFF0 !important; }
+.panel input,.interval-control select,.home-select,.guess-form input,.doodle-live-guess-form input {
+  background:#17152B !important; color:#FFF9F0 !important; border:2px solid #625579 !important;
+}
+.panel input::placeholder,.guess-form input::placeholder,.doodle-live-guess-form input::placeholder { color:#AFA7C5 !important; }
+.game-choice {
+  background:linear-gradient(145deg,#332B50,#29223F) !important;
+  color:#FFF9F0 !important; border:3px solid #66577F !important;
+  box-shadow:0 7px 0 #100E20 !important;
+}
+.game-choice strong,.game-choice h3 { color:#FFF9F0 !important; }
+.game-choice small { color:#D0C9E0 !important; }
+.game-choice-housie { background:linear-gradient(145deg,#553047,#38243F) !important; }
+.game-choice-bingo { background:linear-gradient(145deg,#25445C,#242C4B) !important; }
+.game-choice-doodle { background:linear-gradient(145deg,#49336B,#30264E) !important; }
+.game-choice.selected { border-color:#FFC857 !important; box-shadow:0 7px 0 #100E20,0 0 0 4px rgba(255,200,87,.28) !important; }
+.game-choice .choice-icon { border:2px solid #FFF4DF !important; box-shadow:3px 4px 0 rgba(0,0,0,.28) !important; }
+.game-choice-housie .choice-icon { background:#FFD7A1 !important; }
+.game-choice-bingo .choice-icon { background:#BDEBFF !important; }
+.game-choice-doodle .choice-icon { background:#C8F3DC !important; }
+.primary,.bingo-button,.word-selection-actions button.primary,.doodle-word-selection button.primary {
+  background:linear-gradient(135deg,#FF686B,#FF945F) !important; color:#241B36 !important;
+  border:2px solid #17152B !important; border-radius:15px !important;
+  box-shadow:0 4px 0 #100E20 !important; font-weight:1000 !important;
+}
+.secondary { background:#62D9B0 !important; color:#153B39 !important; border:2px solid #17152B !important; box-shadow:0 4px 0 #100E20 !important; }
+.outline,.ghost { background:#39304F !important; border:2px solid #71628D !important; color:#F8F1FF !important; }
+.host-banner { background:linear-gradient(120deg,#42324E,#2C2B50) !important; border:2px solid #6C5B83 !important; color:#FFF9F0 !important; }
+.host-banner p,.host-banner .status { color:#D0C9E0 !important; }
+.passcode { background:#17152B !important; border:2px dashed #FFC857 !important; }
+.passcode strong { color:#FFC857 !important; }
+.passcode span { color:#D0C9E0 !important; }
+.status.running,.live-dot { color:#62D9B0 !important; }
+.doodle-heading h2 { color:#FFF9F0 !important; }
+.doodle-timer { color:#FFC857 !important; background:#302644 !important; border:2px solid #8B5A76 !important; }
+.doodle-timer.urgent { color:#FFF !important; background:#7B2E4B !important; border-color:#FF8794 !important; }
+.doodle-turn-banner {
+  background:linear-gradient(110deg,#40315C,#302747) !important;
+  border:2px solid #8870B0 !important; color:#FFF9F0 !important;
+  border-radius:18px !important; box-shadow:0 5px 0 #100E20 !important;
+}
+.doodle-turn-banner strong { color:#FFC857 !important; }
+.doodle-turn-banner span { color:#F0EAF8 !important; }
+.doodle-turn-banner b {
+  display:inline-flex !important; align-items:center !important; justify-content:center !important;
+  margin-left:7px !important; padding:7px 17px !important;
+  min-width:92px !important; border-radius:13px !important;
+  background:#FFC857 !important; color:#211A35 !important;
+  border:2px solid #FFF0C2 !important; font-size:clamp(20px,3vw,28px) !important;
+  line-height:1.1 !important; font-weight:1000 !important; letter-spacing:.5px !important;
+  box-shadow:0 3px 0 #A66B31 !important;
+}
+.doodle-word-selection,.doodle-waiting,.doodle-round-result {
+  background:linear-gradient(145deg,#302746,#24203D) !important;
+  border:2px solid #79649D !important; color:#FFF9F0 !important;
+  border-radius:23px !important; box-shadow:0 6px 0 #100E20 !important;
+}
+.word-selection-heading h3,.word-selection-waiting h3,.doodle-waiting h3,.doodle-round-result h3 { color:#FFF9F0 !important; }
+.word-selection-heading p,.word-selection-waiting p,.doodle-waiting p,.doodle-round-result p { color:#D0C9E0 !important; }
+.word-selection-countdown { color:#241B36 !important; background:#FFC857 !important; border:2px solid #FFF0C2 !important; box-shadow:0 3px 0 #A66B31 !important; }
+.doodle-word-option {
+  min-height:66px !important; background:#39304F !important; border:2px solid #71628D !important;
+  color:#FFF9F0 !important; border-radius:16px !important; font-size:17px !important;
+  font-weight:900 !important; box-shadow:0 4px 0 #171329 !important;
+}
+.doodle-word-option:hover { background:#514267 !important; border-color:#FFC857 !important; }
+.doodle-word-option.selected {
+  min-height:76px !important; transform:scale(1.035) !important;
+  background:linear-gradient(135deg,#FFC857,#FF9F63) !important;
+  color:#211A35 !important; border:3px solid #FFF1C7 !important;
+  box-shadow:0 5px 0 #A66B31,0 0 0 4px rgba(255,200,87,.22) !important;
+  font-size:clamp(19px,2.5vw,24px) !important; font-weight:1000 !important;
+}
+.doodle-word-option.selected span { color:#211A35 !important; font-size:22px !important; }
+.doodle-guess-row,.doodle-score-item,.doodle-rank-row { background:#17152B !important; border:1px solid #51466E !important; color:#FFF9F0 !important; }
+.doodle-guess-row strong,.doodle-rank-row strong { color:#FFF9F0 !important; }
+.doodle-guess-row small,.doodle-rank-row span:not(.avatar) { color:#C8C2DC !important; }
+.doodle-rank-row .rank-number,.doodle-rank-row>b:last-child,.doodle-score-item b { color:#FFC857 !important; }
+.count-pill { background:#493650 !important; color:#FFD77A !important; border:1px solid #89647A !important; }
+.bingo-head { color:#72D9F5 !important; }
+.bingo-cell { background:#292442 !important; border:2px solid #51466E !important; color:#FFF9F0 !important; }
+.bingo-cell.marked { background:#1E684F !important; border-color:#62D9B0 !important; color:#E9FFF6 !important; }
+.bingo-cell.free { background:#634A2D !important; color:#FFE08A !important; border-color:#FFC857 !important; }
+.housie-ticket { background:#493650 !important; }
+.housie-cell { background:#292442 !important; border-color:#625579 !important; color:#FFF9F0 !important; }
+.called-grid span { background:#39304F !important; color:#F8F1FF !important; }
+.called-grid span.latest { background:#FF6B6B !important; color:#241B36 !important; }
+.avatar { background:#BDEBFF !important; color:#1D526C !important; }
+.winner-panel,.toast { background:#194C3E !important; border:2px solid #62D9B0 !important; color:#E9FFF6 !important; }
+.winner-panel p { color:#B8F0D9 !important; }
+.toast.error { background:#5A2638 !important; border-color:#FF8794 !important; color:#FFF1F3 !important; }
+.guess-feedback.correct { color:#B9F6DC !important; background:#194C3E !important; border-color:#62D9B0 !important; }
+.guess-feedback.wrong { color:#FFE1E5 !important; background:#5A2638 !important; border-color:#FF8794 !important; }
+.round-times span { background:#194C3E !important; border-color:#62D9B0 !important; color:#E9FFF6 !important; }
+.drawing-tools-expanded { background:#292442 !important; border:1px solid #51466E !important; }
+.drawing-tool-actions .tool-active { background:#9272E8 !important; color:#FFF !important; border-color:#C7B4FF !important; }
+.drawing-tools label { color:#E5DFF0 !important; }
+.drawing-tools-expanded label b { color:#FFC857 !important; }
+/* The drawing surface intentionally stays white for clear sketches. */
+canvas,.doodle-canvas,.drawing-canvas { background:#FFFFFF !important; border:3px solid #E7E0F2 !important; }
+@media(max-width:600px) {
+  .doodle-turn-banner { gap:10px !important; }
+  .doodle-turn-banner b { margin:4px 0 0 !important; font-size:23px !important; }
+  .doodle-word-option.selected { transform:none !important; }
+}
+
+/* =========================================================
+   FINAL THEME: ELECTRIC PLAY PARTY
+   CSS-only visual refresh. Keeps all existing game behaviour.
+   Palette: ink + electric blue + coral + lime + sunshine.
+   ========================================================= */
+:root {
+  --bg-main: #101820;
+  --bg-card: #1B2934;
+  --bg-card-hover: #263946;
+  --bg-input: #111D26;
+  --primary: #FF5D5D;
+  --primary-light: #FF8965;
+  --primary-hover: #E94755;
+  --text-main: #FFFDF7;
+  --text-muted: #C4D0D6;
+  --border: #405565;
+  --success: #4BE0A5;
+  --danger: #FF647C;
+  color-scheme: dark;
+}
+html, body, #root {
+  min-height: 100%;
+  background: #101820 !important;
+  color: #FFFDF7 !important;
+}
+body {
+  background:
+    radial-gradient(ellipse at 8% 3%, rgba(0,190,255,.24), transparent 30%),
+    radial-gradient(ellipse at 94% 12%, rgba(255,92,92,.20), transparent 28%),
+    radial-gradient(ellipse at 88% 90%, rgba(173,235,65,.13), transparent 30%),
+    radial-gradient(ellipse at 8% 82%, rgba(255,190,55,.12), transparent 28%),
+    #101820 !important;
+  color: #FFFDF7 !important;
+}
+.page { color: #FFFDF7 !important; }
+.brand h1,.home-brand h1,.hero h2,.home-intro h2,.panel h3,
+.section-heading h3,.host-banner h2,.doodle-heading h2 { color:#FFFDF7 !important; }
+.brand p,.home-brand p,.hero p,.home-intro p,.muted,.panel>p,
+.small-muted,.footnote,.game-footer { color:#C4D0D6 !important; }
+.home-brand::before { color:#FFD447 !important; text-shadow:3px 3px 0 #D94E52 !important; }
+.home-intro .eyebrow,.eyebrow { color:#FFD447 !important; }
+.home-intro h2 em,.hero h2 em { color:#FF7468 !important; }
+
+/* Bright, distinct game tiles; selected text remains fully readable. */
+.game-picker-three { max-width:920px; gap:16px; }
+.game-choice {
+  position:relative;
+  min-height:150px;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#FFFDF7 !important;
+  background:linear-gradient(145deg,#263C49,#1B2B36) !important;
+  border:3px solid #536B79 !important;
+  border-radius:23px !important;
+  box-shadow:0 7px 0 #080E13,0 15px 26px rgba(0,0,0,.24) !important;
+  transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease,filter .18s ease;
+}
+.game-choice-housie { background:linear-gradient(145deg,#7A3944,#4D2D3C) !important; }
+.game-choice-bingo { background:linear-gradient(145deg,#15506B,#203A55) !important; }
+.game-choice-doodle { background:linear-gradient(145deg,#245B4B,#1D413D) !important; }
+.game-choice:hover { transform:translateY(-4px) rotate(-.4deg); filter:brightness(1.12); }
+.game-choice strong,.game-choice h3,.game-choice small {
+  color:#FFFFFF !important;
+  opacity:1 !important;
+  text-shadow:0 1px 2px rgba(0,0,0,.35);
+}
+.game-choice strong { font-size:17px !important; font-weight:900 !important; }
+.game-choice small { color:#F1F6F7 !important; font-size:12px !important; }
+.game-choice.selected {
+  color:#17232B !important;
+  background:linear-gradient(145deg,#FFE36E,#FFB94F) !important;
+  border:3px solid #FFF3B0 !important;
+  box-shadow:0 7px 0 #9B612A,0 0 0 4px rgba(255,211,77,.25),0 15px 28px rgba(0,0,0,.25) !important;
+}
+.game-choice.selected strong,.game-choice.selected h3,.game-choice.selected small {
+  color:#17232B !important;
+  text-shadow:none !important;
+  opacity:1 !important;
+}
+.game-choice .choice-icon {
+  border:2px solid #FFFDF7 !important;
+  box-shadow:3px 4px 0 rgba(0,0,0,.24) !important;
+}
+.game-choice-housie .choice-icon { background:#FFE0A8 !important; color:#B64C2D !important; }
+.game-choice-bingo .choice-icon { background:#BCEEFF !important; color:#087DA7 !important; }
+.game-choice-doodle .choice-icon { background:#BDF5D8 !important; color:#087D5C !important; }
+.game-choice.selected .choice-icon { background:#FFFFFF !important; color:#17232B !important; }
+
+/* Home cards and forms */
+.panel,.doodle-board-panel,.doodle-guess-panel,.doodle-scoreboard {
+  background:linear-gradient(145deg,#20313D,#192832) !important;
+  border:2px solid #405565 !important;
+  border-radius:20px !important;
+  color:#FFFDF7 !important;
+  box-shadow:0 7px 0 #080E13,0 16px 30px rgba(0,0,0,.22) !important;
+}
+.panel label,.interval-control label,.drawing-tools label { color:#E5EDF0 !important; }
+.panel input,.panel select,.interval-control select,.home-select,
+.guess-form input,.doodle-live-guess-form input {
+  background:#101C25 !important;
+  color:#FFFFFF !important;
+  border:2px solid #526A79 !important;
+  border-radius:13px !important;
+}
+.panel input::placeholder,.guess-form input::placeholder,
+.doodle-live-guess-form input::placeholder { color:#AFC0C9 !important; opacity:1 !important; }
+.panel input:focus,.panel select:focus,.interval-control select:focus,
+.home-select:focus,.guess-form input:focus,.doodle-live-guess-form input:focus {
+  border-color:#32C8F4 !important;
+  box-shadow:0 0 0 4px rgba(50,200,244,.18) !important;
+  outline:none !important;
+}
+.panel-icon,.host-icon { background:#FFE2A8 !important; color:#A94F27 !important; }
+.player-icon { background:#BCEEFF !important; color:#087DA7 !important; }
+.primary,.bingo-button,.word-selection-actions button.primary,.doodle-word-selection button.primary {
+  background:linear-gradient(110deg,#FF5D68,#FF925D) !important;
+  color:#17232B !important;
+  border:2px solid #FFF0D2 !important;
+  border-radius:14px !important;
+  box-shadow:0 4px 0 #9D3E43 !important;
+  font-weight:900 !important;
+}
+.secondary { background:linear-gradient(110deg,#43D9A2,#A8E65C) !important; color:#102B28 !important; border:2px solid #D9FFE9 !important; box-shadow:0 4px 0 #176B54 !important; }
+.primary:hover,.secondary:hover,.bingo-button:hover { transform:translateY(-2px); filter:brightness(1.08); }
+.outline,.ghost { background:#263B48 !important; border:2px solid #587181 !important; color:#FFFFFF !important; border-radius:12px !important; }
+.full,.full span { color:#17232B !important; }
+
+/* Room and game UI */
+.host-banner { background:linear-gradient(115deg,#254B5C,#263A4B) !important; border:2px solid #4C8191 !important; color:#FFF !important; }
+.host-banner p,.host-banner .status,.passcode span { color:#D5E4E8 !important; }
+.passcode { background:#101C25 !important; border:2px dashed #FFD447 !important; }
+.passcode strong { color:#FFD447 !important; }
+.status.running,.live-dot,.correct-note { color:#4BE0A5 !important; }
+.status.paused { color:#FFD447 !important; }
+.current-number { color:#43D5F4 !important; text-shadow:3px 4px 0 #17465B !important; }
+.bingo-head { color:#43D5F4 !important; }
+.bingo-cell { background:#263B48 !important; border:2px solid #526B79 !important; color:#FFFFFF !important; }
+.bingo-cell.marked { background:#176B50 !important; border-color:#4BE0A5 !important; color:#FFFFFF !important; }
+.bingo-cell.free { background:#725222 !important; color:#FFE58A !important; border-color:#FFD447 !important; }
+.housie-ticket { background:#304553 !important; border:2px solid #6A8793 !important; }
+.housie-cell { background:#F8FCFD !important; border-color:#C7D8DE !important; color:#17232B !important; }
+.called-grid span { background:#304653 !important; color:#FFFFFF !important; }
+.called-grid span.latest { background:#FF6B68 !important; color:#17232B !important; }
+.count-pill { background:#514522 !important; color:#FFE58A !important; border:1px solid #B18B35 !important; }
+.avatar { background:#BCEEFF !important; color:#075B79 !important; border:1px solid #E3F9FF !important; }
+.crown { color:#FFD447 !important; }
+.winner-panel,.toast { background:#164B3D !important; border:2px solid #4BE0A5 !important; color:#F0FFF8 !important; }
+.winner-panel p { color:#B8F5D9 !important; }
+.toast.error { background:#5A2638 !important; border-color:#FF8491 !important; color:#FFF !important; }
+.guess-feedback.correct,.doodle-ready-list .is-ready { color:#CFFFF0 !important; background:#164B3D !important; border-color:#4BE0A5 !important; }
+.guess-feedback.wrong { color:#FFF1F3 !important; background:#5A2638 !important; border-color:#FF8491 !important; }
+.doodle-ready-list .not-ready { background:#34434C !important; color:#E4EDF0 !important; border-color:#61747F !important; }
+.round-times span { background:#164B3D !important; border-color:#4BE0A5 !important; color:#EFFFF7 !important; }
+
+/* Word selection and timer: always clear and high contrast. */
+.doodle-word-selection,.doodle-waiting,.doodle-round-result {
+  background:linear-gradient(145deg,#263B48,#1B2B35) !important;
+  border:2px solid #5D7A88 !important;
+  color:#FFFFFF !important;
+  border-radius:21px !important;
+  box-shadow:0 6px 0 #080E13 !important;
+}
+.word-selection-heading h3,.word-selection-waiting h3,.doodle-waiting h3,.doodle-round-result h3 { color:#FFFFFF !important; }
+.word-selection-heading p,.word-selection-waiting p,.doodle-waiting p,.doodle-round-result p { color:#D7E4E8 !important; }
+.word-selection-countdown { color:#17232B !important; background:#FFD447 !important; border:2px solid #FFF1B5 !important; box-shadow:0 3px 0 #9B7120 !important; }
+.doodle-word-option { background:#304653 !important; border:2px solid #67818D !important; color:#FFFFFF !important; border-radius:15px !important; box-shadow:0 4px 0 #0B151B !important; }
+.doodle-word-option:hover { background:#3A5968 !important; border-color:#43D5F4 !important; }
+.doodle-word-option.selected { background:linear-gradient(135deg,#FFE36E,#FFB94F) !important; color:#17232B !important; border:3px solid #FFF5C9 !important; box-shadow:0 5px 0 #9B612A,0 0 0 4px rgba(255,211,77,.2) !important; }
+.doodle-word-option.selected span { color:#17232B !important; }
+.doodle-turn-banner { background:linear-gradient(110deg,#244B5B,#263B4A) !important; border:2px solid #4E8797 !important; color:#FFFFFF !important; border-radius:17px !important; box-shadow:0 5px 0 #080E13 !important; }
+.doodle-turn-banner strong { color:#FFD447 !important; }
+.doodle-turn-banner span { color:#FFFFFF !important; }
+.doodle-turn-banner b { background:#FFD447 !important; color:#17232B !important; border:2px solid #FFF1B5 !important; box-shadow:0 3px 0 #9B7120 !important; }
+.doodle-timer { color:#FFD447 !important; background:#263B48 !important; border:2px solid #6B8793 !important; }
+.doodle-timer.urgent { color:#FFFFFF !important; background:#702D3B !important; border-color:#FF8491 !important; }
+.doodle-guess-row,.doodle-score-item,.doodle-rank-row { background:#14232C !important; border:1px solid #405565 !important; color:#FFFFFF !important; }
+.doodle-guess-row strong,.doodle-rank-row strong { color:#FFFFFF !important; }
+.doodle-guess-row small,.doodle-rank-row span:not(.avatar) { color:#C4D0D6 !important; }
+.doodle-rank-row .rank-number,.doodle-rank-row>b:last-child,.doodle-score-item b { color:#FFD447 !important; }
+.drawing-tools-expanded { background:#1B2B35 !important; border:1px solid #526B79 !important; }
+.drawing-tool-actions .tool-active { background:#43D5F4 !important; color:#10232D !important; border-color:#BCEEFF !important; }
+.drawing-tools-expanded label b { color:#FFD447 !important; }
+.guess-private-note { background:#263B48 !important; border-color:#526B79 !important; color:#E7F0F2 !important; }
+/* White drawing canvas is intentional for visibility of every pen colour. */
+canvas,.doodle-canvas,.drawing-canvas { background:#FFFFFF !important; border:3px solid #DCE8EC !important; border-radius:16px !important; }
+
+/* Two-column create/join panels on desktop; stack only on narrow phones. */
+.entry-grid { grid-template-columns:repeat(2,minmax(0,1fr)) !important; max-width:900px !important; gap:18px !important; }
+@media(max-width:560px) {
+  .page { padding:22px 14px 28px !important; }
+  .entry-grid { grid-template-columns:1fr !important; }
+  .game-choice { min-height:140px !important; }
+  .doodle-turn-banner { gap:10px !important; }
+  .doodle-turn-banner b { margin:4px 0 0 !important; font-size:23px !important; }
+  .doodle-word-option.selected { transform:none !important; }
+}
